@@ -1,1 +1,1 @@
-Welcome to the compact-conflict wiki!
+Welcome to the world-conflict wiki!
